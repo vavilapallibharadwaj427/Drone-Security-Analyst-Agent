@@ -1,0 +1,699 @@
+{
+  "scenario": "video",
+  "source": {
+    "title": "person-bicycle-car-detection.mp4 (Intel IoT DevKit sample videos)",
+    "url": "https://github.com/intel-iot-devkit/sample-videos",
+    "license": "CC BY 4.0",
+    "captioned_by": "gemini-3.5-flash-lite / gemini-3.1-flash-lite",
+    "telemetry": "synthetic"
+  },
+  "property": {
+    "known_vehicles": []
+  },
+  "telemetry": [
+    {
+      "timestamp": "2026-12-14T14:00:00",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 90.0,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:02",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 90.0,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:04",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.9,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:06",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.9,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:08",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.8,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:10",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.8,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:12",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.7,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:14",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.7,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:16",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.6,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:18",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.6,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:20",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.5,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:22",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.5,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:24",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.4,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:26",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.4,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:28",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.3,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:30",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.3,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:32",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.2,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:34",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.2,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:36",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.2,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:38",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.1,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:40",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.1,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:42",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.0,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:44",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 89.0,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:46",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 88.9,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:48",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 88.9,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:50",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 88.8,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    },
+    {
+      "timestamp": "2026-12-14T14:00:52",
+      "drone_id": "DRONE-01",
+      "lat": 18.5625,
+      "lon": 73.7765,
+      "altitude_m": 30.0,
+      "battery_pct": 88.8,
+      "zone": "parking",
+      "wind_speed_mps": 3.0
+    }
+  ],
+  "frames": [
+    {
+      "frame_id": "F0001",
+      "timestamp": "2026-12-14T14:00:00",
+      "description": "An empty parking lot is visible from above, with no people, vehicles, or animals present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0001.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0002",
+      "timestamp": "2026-12-14T14:00:02",
+      "description": "A person wearing dark clothing and a cap is walking across an empty parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0002.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "dark top"
+          },
+          "action": "walking",
+          "confidence": 0.99
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0003",
+      "timestamp": "2026-12-14T14:00:04",
+      "description": "A person in a dark jacket and jeans is walking across a parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0003.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "dark jacket"
+          },
+          "action": "walking",
+          "confidence": 0.99
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0004",
+      "timestamp": "2026-12-14T14:00:06",
+      "description": "A person wearing a dark jacket and light pants is walking across a parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0004.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "dark jacket"
+          },
+          "action": "walking",
+          "confidence": 0.99
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0005",
+      "timestamp": "2026-12-14T14:00:08",
+      "description": "An empty parking lot is visible with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0005.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0006",
+      "timestamp": "2026-12-14T14:00:10",
+      "description": "An empty parking lot is visible with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0006.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0007",
+      "timestamp": "2026-12-14T14:00:12",
+      "description": "An empty parking lot with no people or vehicles visible.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0007.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0008",
+      "timestamp": "2026-12-14T14:00:14",
+      "description": "An empty parking lot is visible with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0008.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0009",
+      "timestamp": "2026-12-14T14:00:16",
+      "description": "A white car is driving in the parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0009.jpg",
+      "objects": [
+        {
+          "object_type": "car",
+          "attributes": "white",
+          "action": "driving",
+          "confidence": 0.99
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0010",
+      "timestamp": "2026-12-14T14:00:18",
+      "description": "A white SUV is driving across the parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0010.jpg",
+      "objects": [
+        {
+          "object_type": "suv",
+          "attributes": "white",
+          "action": "driving",
+          "confidence": 0.99
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0011",
+      "timestamp": "2026-12-14T14:00:20",
+      "description": "An empty parking lot is visible from an overhead view.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0011.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0012",
+      "timestamp": "2026-12-14T14:00:22",
+      "description": "An empty parking lot is visible from an overhead view.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0012.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0013",
+      "timestamp": "2026-12-14T14:00:24",
+      "description": "An empty parking lot is visible from an overhead view.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0013.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0014",
+      "timestamp": "2026-12-14T14:00:26",
+      "description": "A person is standing with a bicycle in a parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0014.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "dark top"
+          },
+          "action": "standing",
+          "confidence": 0.95
+        },
+        {
+          "object_type": "bicycle",
+          "attributes": {
+            "color": "white"
+          },
+          "action": "stopped",
+          "confidence": 0.95
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0015",
+      "timestamp": "2026-12-14T14:00:28",
+      "description": "A person is walking while pushing a bicycle across the parking lot.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0015.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "dark jacket"
+          },
+          "action": "walking",
+          "confidence": 0.95
+        },
+        {
+          "object_type": "bicycle",
+          "attributes": {
+            "color": "white"
+          },
+          "action": "walking",
+          "confidence": 0.95
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0016",
+      "timestamp": "2026-12-14T14:00:30",
+      "description": "An empty parking lot with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0016.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0017",
+      "timestamp": "2026-12-14T14:00:32",
+      "description": "An empty parking lot is visible with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0017.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0018",
+      "timestamp": "2026-12-14T14:00:34",
+      "description": "An empty parking lot is visible from an overhead camera.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0018.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0019",
+      "timestamp": "2026-12-14T14:00:36",
+      "description": "An empty parking lot is visible from an aerial perspective.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0019.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0020",
+      "timestamp": "2026-12-14T14:00:38",
+      "description": "An empty parking lot is visible from an overhead view.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0020.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0021",
+      "timestamp": "2026-12-14T14:00:40",
+      "description": "An empty parking lot is visible with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0021.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0022",
+      "timestamp": "2026-12-14T14:00:42",
+      "description": "A person in a light grey top and dark trousers is walking in a parking area.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0022.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "light grey top"
+          },
+          "action": "walking",
+          "confidence": 0.99
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0023",
+      "timestamp": "2026-12-14T14:00:44",
+      "description": "A person walks across a parking lot while a car is visible at the bottom left.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0023.jpg",
+      "objects": [
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "grey top"
+          },
+          "action": "walking",
+          "confidence": 0.95
+        },
+        {
+          "object_type": "car",
+          "attributes": {
+            "color": "blue"
+          },
+          "action": "stopped",
+          "confidence": 0.95
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0024",
+      "timestamp": "2026-12-14T14:00:46",
+      "description": "A light blue car drives through a parking lot while a person rides a bicycle in the background.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0024.jpg",
+      "objects": [
+        {
+          "object_type": "car",
+          "attributes": "light blue",
+          "action": "driving",
+          "confidence": 0.99
+        },
+        {
+          "object_type": "person",
+          "attributes": "dark clothing",
+          "action": "cycling",
+          "confidence": 0.9
+        },
+        {
+          "object_type": "bicycle",
+          "attributes": "",
+          "action": "cycling",
+          "confidence": 0.9
+        }
+      ],
+      "risk_hint": "Monitor vehicle and cyclist movement in the parking area."
+    },
+    {
+      "frame_id": "F0025",
+      "timestamp": "2026-12-14T14:00:48",
+      "description": "A light blue car is driving in the parking lot while a person in dark clothing walks with a bicycle nearby.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0025.jpg",
+      "objects": [
+        {
+          "object_type": "car",
+          "attributes": {
+            "color": "blue"
+          },
+          "action": "driving",
+          "confidence": 0.99
+        },
+        {
+          "object_type": "person",
+          "attributes": {
+            "clothing": "dark jacket"
+          },
+          "action": "walking",
+          "confidence": 0.95
+        },
+        {
+          "object_type": "bicycle",
+          "action": "walking",
+          "confidence": 0.95
+        }
+      ],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0026",
+      "timestamp": "2026-12-14T14:00:50",
+      "description": "An empty parking area is visible from above with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0026.jpg",
+      "objects": [],
+      "risk_hint": ""
+    },
+    {
+      "frame_id": "F0027",
+      "timestamp": "2026-12-14T14:00:52",
+      "description": "The parking lot is empty with no people or vehicles present.",
+      "zone": "parking",
+      "source": "video",
+      "thumbnail": "data/video_frames/F0027.jpg",
+      "objects": [],
+      "risk_hint": ""
+    }
+  ]
+}

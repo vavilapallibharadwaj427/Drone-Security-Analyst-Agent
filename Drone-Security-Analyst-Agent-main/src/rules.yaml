@@ -1,0 +1,88 @@
+# Alert rules. Edit this file to change when the agent alerts; no code changes needed.
+#
+# subject                  person, vehicle or drone
+# zones / time             where and when the rule applies (a time window may cross midnight)
+# min_consecutive_frames   frames in a row, in the same zone, that show the subject
+# min_dwell_minutes        the subject must be in one zone for longer than this
+# min_visits               number of visits today
+# unknown_only             ignore vehicles on the property's known list
+# any_of                   drone limits: the rule fires if any one is broken
+# superseded_by            stay quiet if this rule already alerted about the same subject
+# once_per_visit           alert once per visit instead of repeating after the cooldown
+#
+# Templates can use {name} {zone} {time} {start} {visit} {dwell} {battery} {wind} {altitude}.
+# {start} is when the current run of consecutive frames began.
+
+cooldown_minutes: 30
+
+rules:
+  - id: R1
+    description: Person loitering at night
+    category: security
+    severity: HIGH
+    subject: person
+    zones: [main_gate, perimeter_fence]
+    time: ["22:00", "05:00"]
+    min_consecutive_frames: 3
+    superseded_by: R2
+    message: "Person loitering at {zone}, {start}."
+    recommendation: "Dispatch guard to {zone} and keep the drone on this person."
+
+  - id: R2
+    description: Person inside the perimeter at night
+    category: security
+    severity: CRITICAL
+    subject: person
+    zones: [perimeter_fence, backyard]
+    time: ["22:00", "05:00"]
+    message: "Person intruding at {zone}, {time}."
+    recommendation: "Dispatch guard to {zone} now, call the owner and prepare to call the police."
+
+  - id: R3
+    description: Unknown vehicle returning on the same day
+    category: security
+    severity: MEDIUM
+    subject: vehicle
+    unknown_only: true
+    min_visits: 2
+    once_per_visit: true
+    message: "{name} returned to {zone} for its {visit} visit today, {time}."
+    recommendation: "Ask the owner whether {name} is expected. If so, add it to the known list."
+
+  - id: R4
+    description: Unknown vehicle parked for a long time
+    category: security
+    severity: MEDIUM
+    subject: vehicle
+    unknown_only: true
+    min_dwell_minutes: 30
+    message: "{name} parked at {zone} for {dwell} minutes, {time}."
+    recommendation: "Send guard to {zone} to check the vehicle and note its license plate."
+
+  - id: R5
+    description: Drone battery low
+    category: safety
+    severity: HIGH
+    subject: drone
+    any_of: {battery_below: 20}
+    message: "Drone battery low at {battery}%, {time}."
+    recommendation: "Return drone to dock now and recharge before the next patrol."
+
+  - id: R6
+    description: Strong wind or abnormal altitude
+    category: safety
+    severity: MEDIUM
+    subject: drone
+    any_of: {wind_above: 12, altitude_above: 40}
+    message: "Unsafe flying conditions at {zone} (wind {wind} m/s, altitude {altitude} m), {time}."
+    recommendation: "Lower the drone to its normal altitude and pause the patrol until the wind drops."
+
+  - id: R7
+    description: Person in a restricted zone during the day
+    category: security
+    severity: LOW
+    subject: person
+    zones: [perimeter_fence, backyard]
+    time: ["05:00", "22:00"]
+    message: "Person in restricted zone at {zone}, {time}."
+    recommendation: "Check whether this person is authorized to be at {zone}."
